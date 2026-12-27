@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Tasks from scope",
+  "unit": "tasks",
+  "fields": [
+   {
+    "label": "Scope points",
+    "default": 40.0
+   },
+   {
+    "label": "Points per task",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Agent sessions",
+  "unit": "sessions",
+  "fields": [
+   {
+    "label": "Tasks",
+    "default": 10.0
+   },
+   {
+    "label": "Tasks per session",
+    "default": 2.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Review minutes",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Tasks",
+    "default": 10.0
+   },
+   {
+    "label": "Minutes per task",
+    "default": 12.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Test cases to write",
+  "unit": "tests",
+  "fields": [
+   {
+    "label": "Features",
+    "default": 6.0
+   },
+   {
+    "label": "Tests per feature",
+    "default": 5.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Plan buffer",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Estimate hours",
+    "default": 20.0
+   },
+   {
+    "label": "Buffer percent",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*(1+b/100)"
+ },
+ {
+  "name": "Parallel lanes",
+  "unit": "lanes",
+  "fields": [
+   {
+    "label": "Independent tasks",
+    "default": 12.0
+   },
+   {
+    "label": "Tasks per lane",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Checkpoint count",
+  "unit": "checks",
+  "fields": [
+   {
+    "label": "Session hours",
+    "default": 6.0
+   },
+   {
+    "label": "Hours between checks",
+    "default": 1.5
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Rework risk share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Tasks",
+    "default": 20.0
+   },
+   {
+    "label": "Risky tasks",
+    "default": 5.0
+   }
+  ],
+  "expr": "b/a*100"
+ },
+ {
+  "name": "Spec words per task",
+  "unit": "words",
+  "fields": [
+   {
+    "label": "Spec words",
+    "default": 2400.0
+   },
+   {
+    "label": "Tasks",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Acceptance criteria",
+  "unit": "criteria",
+  "fields": [
+   {
+    "label": "Features",
+    "default": 8.0
+   },
+   {
+    "label": "Criteria each",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Merge queue time",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Pull requests",
+    "default": 6.0
+   },
+   {
+    "label": "Minutes each",
+    "default": 18.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Done definition score",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Criteria met",
+    "default": 17.0
+   },
+   {
+    "label": "Criteria total",
+    "default": 20.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
